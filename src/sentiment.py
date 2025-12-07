@@ -14,5 +14,4 @@ def get_sentiment(text):
     else:
         return f"Neutral({sentiment_score})"
 
-
 # print(get_sentiment(text))
