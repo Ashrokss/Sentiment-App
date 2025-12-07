@@ -2,6 +2,9 @@
 
 A simple web application that analyzes the sentiment of text using TextBlob and Gradio.
 
+<img width="1366" height="603" alt="image" src="https://github.com/user-attachments/assets/8c4d2a47-5e44-4213-b05e-a0bcca06aae9" />
+
+
 ## Features
 
 - Clean and intuitive web interface
