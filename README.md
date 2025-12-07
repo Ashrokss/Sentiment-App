@@ -22,8 +22,9 @@ A simple web application that analyzes the sentiment of text using TextBlob and 
 
 1. Clone this repository:
 ```bash
-git clone [your-repository-url]
+git clone https://github.com/Ashrokss/Sentiment-App.git
 cd sentiment-app
+cd src 
 ```
 
 2. Install dependencies:
@@ -35,7 +36,7 @@ uv sync
 
 1. Start the application:
 ```bash
-python app.py
+uv run app.py
 ```
 
 2. Open your web browser and navigate to `http://localhost:7860`
